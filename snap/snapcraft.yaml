@@ -59,6 +59,7 @@ parts:
     build-snaps:
       - go
     stage-packages:
+      - clamav
       - git
     plugin: go
     source: .

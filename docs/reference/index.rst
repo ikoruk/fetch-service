@@ -15,6 +15,7 @@ Reference
    cargo_index
    charmcraft
    chisel_release
+   clamav_cvd
    control-api
    deb
    git_smart_query

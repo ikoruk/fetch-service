@@ -30,6 +30,7 @@ import (
 	"github.com/canonical/fetch-service/inspectors/bldbin"
 	"github.com/canonical/fetch-service/inspectors/cargo"
 	"github.com/canonical/fetch-service/inspectors/chisel"
+	"github.com/canonical/fetch-service/inspectors/clamav"
 	. "github.com/canonical/fetch-service/inspectors/common"
 	"github.com/canonical/fetch-service/inspectors/craft"
 	"github.com/canonical/fetch-service/inspectors/deb"
@@ -132,6 +133,8 @@ func New(permissive bool, cfg config.InspectorsConfig) Inspectors {
 		lxd.NewSimpleStreamsDownloadInspector(),
 		lxd.NewRootfsInspector(),
 		lxd.NewInstanceTypesInspector(),
+
+		clamav.CVDInspector{},
 
 		// default inspector
 		// must be the last inspector to run
